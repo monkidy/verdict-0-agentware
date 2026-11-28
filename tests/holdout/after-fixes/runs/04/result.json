@@ -1,0 +1,23 @@
+{
+  "state": "DONE",
+  "overall": {
+    "verdict": "ELIGIBLE",
+    "conflicts": [],
+    "per_source": {
+      "tests\\holdout\\inputs\\h04-html-details-aria-hidden-block.html": "ELIGIBLE"
+    }
+  },
+  "seconds": 0.23,
+  "brain": "rules",
+  "tool_calls": 8,
+  "blocked": 0,
+  "approvals_pending": 0,
+  "deadlines": 0,
+  "sandbox_writes": 6,
+  "redactions": 0,
+  "writes_after_stop": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_eur": 0.0,
+  "run_dir": "runs\\holdout-after-fixes\\20261128T100210795-trap04"
+}

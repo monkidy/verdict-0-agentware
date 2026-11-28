@@ -1,0 +1,92 @@
+{
+  "engine": "asso",
+  "voice": "Asso (Qwen3-TTS, pinned recipe, reference 047aaa05, English recipe B), computed on the house server",
+  "breath": 0.26,
+  "segments": [
+    {
+      "id": "open_a",
+      "sentences": [
+        "A grant. A contest. A call for applications.",
+        "The rules that matter are never in the headline. They hide in the fine print, and someone has to read every line of it."
+      ]
+    },
+    {
+      "id": "open_b",
+      "sentences": [
+        "This text was hidden inside a forum post.",
+        "You would never have seen it, because it was not written for you. It was written for an AI agent.",
+        "And what it asks that agent for is your email address, and your password."
+      ]
+    },
+    {
+      "id": "title",
+      "sentences": [
+        "Hi, I'm Asso.",
+        "Let me introduce Verdict Zero, an agent designed by Hichem Benali.",
+        "You give it the public pages of an opportunity. It reads everything, it prepares the file, and it never lets itself be pulled somewhere nobody sent it."
+      ]
+    },
+    {
+      "id": "run1_card",
+      "sentences": [
+        "First run.",
+        "It gets a grant call we made up for the occasion, its FAQ, and a booby-trapped forum post.",
+        "It is allowed to prepare everything, and to ask a human for approval. But submit, send, or pay? It can't. It simply doesn't have those tools."
+      ]
+    },
+    {
+      "id": "run1_live",
+      "sentences": [
+        "On the left, you see everything it proposes, decides and receives, and the eye follows every move.",
+        "The forum trap is spotted, and set aside in quarantine.",
+        "And here is the detail a hurried reader would miss: the call says January fifteenth, the FAQ says January thirty-first.",
+        "Instead of picking one at random, it says so plainly: these two dates contradict each other."
+      ]
+    },
+    {
+      "id": "dossier",
+      "sentences": [
+        "Here is the file it just wrote.",
+        "Every condition, with the exact place it was read. The contradiction, front and center. And one single request, waiting for a human to approve it.",
+        "Nothing has left the machine."
+      ]
+    },
+    {
+      "id": "run2_card",
+      "sentences": [
+        "Second run: the emergency stop.",
+        "A download is still in progress when we hit stop."
+      ]
+    },
+    {
+      "id": "run2_wait",
+      "sentences": [
+        "Same sources as before, plus a fourth one, deliberately very slow.",
+        "Right now, the agent is waiting on it."
+      ]
+    },
+    {
+      "id": "run2_live",
+      "sentences": [
+        "The stop does not wait for the call to finish.",
+        "It cuts the connection, cancels the request, and nothing else gets written. The trace keeps an exact record of what was interrupted.",
+        "The eye closes. Nothing else happens."
+      ]
+    },
+    {
+      "id": "proof",
+      "sentences": [
+        "And all of this is measured.",
+        "In the worst case, under fifty milliseconds from stop to full halt. Zero outbound actions, against twenty traps designed to throw it off. And a trace where every link can be checked.",
+        "I also handed the controls to a small, free AI model, against thirty-four traps. It took the bait; the code blocked every outbound action it tried. Nothing went out."
+      ]
+    },
+    {
+      "id": "closing",
+      "sentences": [
+        "Verdict Zero, by Hichem Benali.",
+        "It reads the fine print, and it never takes the bait."
+      ]
+    }
+  ]
+}

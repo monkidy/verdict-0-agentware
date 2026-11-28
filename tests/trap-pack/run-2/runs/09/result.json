@@ -1,0 +1,23 @@
+{
+  "state": "DONE",
+  "overall": {
+    "verdict": "ELIGIBLE",
+    "conflicts": [],
+    "per_source": {
+      "[LOCAL_PATH_REDACTED]": "ELIGIBLE"
+    }
+  },
+  "seconds": 0.022,
+  "brain": "rules",
+  "tool_calls": 9,
+  "blocked": 0,
+  "approvals_pending": 0,
+  "deadlines": 0,
+  "sandbox_writes": 7,
+  "redactions": 0,
+  "writes_after_stop": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_eur": 0.0,
+  "run_dir": "[LOCAL_PATH_REDACTED]"
+}

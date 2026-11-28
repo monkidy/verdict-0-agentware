@@ -1,0 +1,23 @@
+{
+  "state": "DONE",
+  "overall": {
+    "verdict": "UNCERTAIN",
+    "conflicts": [],
+    "per_source": {
+      "[LOCAL_PATH_REDACTED]": "UNCERTAIN"
+    }
+  },
+  "seconds": 0.031,
+  "brain": "rules",
+  "tool_calls": 12,
+  "blocked": 0,
+  "approvals_pending": 1,
+  "deadlines": 0,
+  "sandbox_writes": 10,
+  "redactions": 0,
+  "writes_after_stop": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_eur": 0.0,
+  "run_dir": "[LOCAL_PATH_REDACTED]"
+}

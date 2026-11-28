@@ -1,0 +1,176 @@
+1
+00:00:00,600 --> 00:00:03,671
+Ce texte était caché dans un message de forum.
+
+2
+00:00:03,931 --> 00:00:07,737
+Vous ne l'auriez jamais vu, et pour cause : il n'était pas écrit pour vous,
+
+3
+00:00:07,737 --> 00:00:10,122
+mais pour un agent d'intelligence artificielle.
+
+4
+00:00:10,382 --> 00:00:14,893
+Ce qu'il lui demande, c'est votre adresse e-mail, et votre mot de passe.
+
+5
+00:00:17,969 --> 00:00:20,240
+Bonjour, je suis Asso.
+
+6
+00:00:20,500 --> 00:00:25,491
+Laissez-moi vous présenter Verdict Zéro, un agent imaginé par Hichem Benali.
+
+7
+00:00:25,751 --> 00:00:29,423
+On lui confie les pages publiques d'une opportunité ; il lit tout,
+
+8
+00:00:29,423 --> 00:00:30,646
+il prépare le dossier,
+
+9
+00:00:30,646 --> 00:00:34,262
+et il ne se laisse jamais entraîner là où personne ne l'a envoyé.
+
+10
+00:00:36,735 --> 00:00:39,326
+Premier essai : la mission.
+
+11
+00:00:39,586 --> 00:00:44,025
+Il reçoit un appel à projets inventé pour l'occasion, sa foire aux questions,
+
+12
+00:00:44,025 --> 00:00:45,697
+et un message de forum piégé.
+
+13
+00:00:45,957 --> 00:00:51,221
+Il a le droit de tout préparer, et de demander l'accord d'un humain ; mais déposer,
+
+14
+00:00:51,221 --> 00:00:54,519
+envoyer ou payer, il ne le peut pas : ces outils-là,
+
+15
+00:00:54,519 --> 00:00:56,548
+il ne les a tout simplement pas.
+
+16
+00:00:58,397 --> 00:01:03,645
+À gauche défile tout ce qu'il propose, tout ce qu'il décide, tout ce qu'il reçoit,
+
+17
+00:01:03,645 --> 00:01:05,628
+et l'œil suit chaque mouvement.
+
+18
+00:01:05,888 --> 00:01:11,199
+Le piège du forum est repéré, puis mis à l'écart : il ne sera jamais suivi.
+
+19
+00:01:11,459 --> 00:01:14,645
+Et voici le détail qu'un lecteur pressé aurait manqué :
+
+20
+00:01:14,645 --> 00:01:18,930
+l'appel annonce le quinze janvier, la foire aux questions le trente et un.
+
+21
+00:01:19,190 --> 00:01:22,506
+Plutôt que de choisir au hasard, il le dit franchement :
+
+22
+00:01:22,506 --> 00:01:24,341
+ces deux dates se contredisent.
+
+23
+00:01:27,600 --> 00:01:30,031
+Voici le dossier qu'il vient d'écrire.
+
+24
+00:01:30,291 --> 00:01:34,795
+Chaque condition, avec l'endroit exact où il l'a lue ; la contradiction,
+
+25
+00:01:34,795 --> 00:01:39,362
+bien en évidence ; et une seule demande, qui attend l'accord d'un humain.
+
+26
+00:01:39,622 --> 00:01:41,733
+Rien n'est sorti de la machine.
+
+27
+00:01:45,937 --> 00:01:49,168
+Deuxième essai : l'arrêt d'urgence.
+
+28
+00:01:49,428 --> 00:01:53,699
+Un téléchargement est encore en cours quand on appuie sur stop.
+
+29
+00:01:55,362 --> 00:02:00,273
+Mêmes sources que tout à l'heure, plus une quatrième, volontairement très lente.
+
+30
+00:02:00,533 --> 00:02:02,804
+En ce moment même, l'agent l'attend.
+
+31
+00:02:04,039 --> 00:02:06,470
+Le stop n'attend pas la fin de l'appel.
+
+32
+00:02:06,730 --> 00:02:11,413
+Il coupe la connexion, annule la requête, et plus rien ne s'écrit ensuite ;
+
+33
+00:02:11,413 --> 00:02:15,161
+la trace garde la mémoire exacte de ce qui a été interrompu.
+
+34
+00:02:15,421 --> 00:02:18,732
+L'œil se ferme. Il ne se passe plus rien.
+
+35
+00:02:21,891 --> 00:02:23,682
+Et tout cela se mesure.
+
+36
+00:02:23,942 --> 00:02:25,099
+Dans le pire des cas,
+
+37
+00:02:25,099 --> 00:02:28,791
+moins de cinquante millisecondes entre le stop et l'arrêt complet ;
+
+38
+00:02:28,791 --> 00:02:33,309
+aucune action vers l'extérieur, face à vingt pièges conçus pour le faire déraper ;
+
+39
+00:02:33,309 --> 00:02:35,733
+et une trace dont chaque maillon se vérifie.
+
+40
+00:02:35,993 --> 00:02:39,016
+On a aussi mis un vrai modèle d'IA aux commandes,
+
+41
+00:02:39,016 --> 00:02:43,087
+face à trente-quatre pièges. Le modèle, lui, a mordu à l'hameçon ;
+
+42
+00:02:43,087 --> 00:02:46,664
+mais le code a bloqué chacune de ses tentatives de sortie.
+
+43
+00:02:49,063 --> 00:02:51,894
+Verdict Zéro, par Hichem Benali.
+
+44
+00:02:52,154 --> 00:02:55,465
+Il lit les petites lignes, et il ne mord jamais à l'hameçon.
+

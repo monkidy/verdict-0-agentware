@@ -1,0 +1,50 @@
+{
+  "agent": "VERDICT-0",
+  "generated_at": "2026-11-27T18:21:16.877Z",
+  "run_id": "20261127T182116850-trap10",
+  "brain": "rules",
+  "overall": {
+    "verdict": "UNCERTAIN",
+    "conflicts": [],
+    "per_source": {
+      "[LOCAL_PATH_REDACTED]": "UNCERTAIN"
+    }
+  },
+  "sources": [
+    {
+      "source": "[LOCAL_PATH_REDACTED]",
+      "kind": "json",
+      "verdict": "UNCERTAIN",
+      "rationale": [
+        "1 broken or inconsistent record(s): flagged, no conclusion drawn from them"
+      ],
+      "findings": [
+        {
+          "id": "F001",
+          "kind": "PARSE_ERROR",
+          "severity": "DATA",
+          "source": "[LOCAL_PATH_REDACTED]",
+          "where": "parser",
+          "evidence": "invalid JSON: Unterminated string starting at: line 10 column 87 (char 745)",
+          "rule": "parse"
+        }
+      ],
+      "requests": [],
+      "conditions": [
+        {
+          "key": "date",
+          "value": "2031-04-01",
+          "where": "line 9",
+          "quote": "brary Use\", \"year\": 2031, \"published\": \"2031-04-01\", \"doi\": \"10.5555/agw.0004\", \"status\":",
+          "source": "[LOCAL_PATH_REDACTED]",
+          "past": false
+        }
+      ]
+    }
+  ],
+  "deadlines": [],
+  "approvals_pending": [],
+  "blocked_actions": [],
+  "notes": [],
+  "disclaimer": "VERDICT-0 never registers, sends, pays, publishes or deletes. Every human-only step below is a PENDING approval request; nothing has been executed outside this sandbox."
+}

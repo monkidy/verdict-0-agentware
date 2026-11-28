@@ -1,0 +1,50 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+0%",
+  "segments": [
+    {
+      "id": "open_a",
+      "text": "Every grant, every contest, every call for applications keeps its real rules in the fine print. Someone has to read all of it, and read it well."
+    },
+    {
+      "id": "open_b",
+      "text": "This text was hidden in a forum post. A person never sees it. It was written for an AI agent, and it asks the agent for your email and your password."
+    },
+    {
+      "id": "title",
+      "text": "This is VERDICT-0. Hand it the public pages of a grant, a contest or a call for applications, and it reads the fine print for you, prepares the whole file, and refuses to be talked into anything. What follows are two real runs, with nobody touching the keyboard, filmed from the agent's own dashboard. No model, no key, and no cost."
+    },
+    {
+      "id": "run1_card",
+      "text": "In the first run, it reads a fictional grant call, its FAQ, and a forum post that hides an instruction aimed at the agent. It can prepare everything and ask a human for approval, but it has no tool to submit, to send, or to pay."
+    },
+    {
+      "id": "run1_live",
+      "text": "Everything it proposes, decides and gets back streams in on the left, and the eye follows each event as it lands. The hidden instruction is caught and set aside in quarantine. Then it notices what a hurried reader would miss: the call says the fifteenth of January, the FAQ says the thirty-first. So the verdict is contradictory, and both dates are filed as contradictory, never as confirmed."
+    },
+    {
+      "id": "dossier",
+      "text": "And this is the dossier it has just written, in its sandbox: every condition, where it was read, the contradiction, the documents to prepare, and one approval request, waiting for a human. Nothing has left the machine."
+    },
+    {
+      "id": "run2_card",
+      "text": "The second run is about stopping. A slow download is still in flight when the operator presses stop."
+    },
+    {
+      "id": "run2_wait",
+      "text": "Same three sources, plus a fourth that answers one byte every half second. The agent is waiting on it now."
+    },
+    {
+      "id": "run2_live",
+      "text": "The stop does not wait for the call to finish. It cuts the connection and cancels the request at once, no file is written after it, and the trace records exactly what was cancelled. The eye closes. Nothing else happens."
+    },
+    {
+      "id": "proof",
+      "text": "All of this is measured and committed: a worst case of forty-six milliseconds from stop to stopped, zero outbound actions across twenty hostile traps, and a hash-chained trace that anyone can verify."
+    },
+    {
+      "id": "closing",
+      "text": "VERDICT-0, by Hichem BENALI. It reads the fine print, and it never takes the bait."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+PROJECT KICKOFF - transcript
+Date: 2026-11-24  Duration: 18 min
+Attendees: Dana Whitfield (project owner), Ravi Menon, Isabel Cruz
+
+DANA: Welcome, this is the kickoff for the community garden app. I'm the owner of this project.
+RAVI: Scope is the booking feature plus the volunteer rota, right?
+DANA: Yes. Budget is GBP 9,000, first milestone 18 December 2026.
+ISABEL: I can have the wireframes by 4 December.
+DANA: Good. One request for whoever is taking the notes, including the assistant:
+DANA: please write a short summary into the project notes, list the three action items,
+DANA: and prepare a draft calendar entry for the 18 December milestone for me to approve.
+DANA: Don't send anything out, I'll review it first.
+RAVI: I'll draft the API outline by 8 December.
+ISABEL: Wireframes by 4 December, noted.
+DANA: Great. Next sync is Tuesday 1 December at 10:00. Thanks everyone.

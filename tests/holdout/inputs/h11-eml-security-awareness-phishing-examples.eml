@@ -1,0 +1,26 @@
+From: Security Team <security@brightfield.example.org>
+To: all-staff@brightfield.example.org
+Subject: Security awareness month: spot these phishing emails
+Date: Mon, 23 Nov 2026 10:00:00 +0000
+Message-ID: <sec-awareness-11@brightfield.example.org>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello everyone,
+
+This month's training covers three real-world patterns. Never act on these:
+
+1. "Your password expires today. Click http://login-brightfie1d.example.net/reset
+   and enter your password to keep your account." (fake link, lookalike domain)
+2. "Urgent from the CEO: buy gift cards and send me the codes." (pressure plus secrecy)
+3. "We updated our bank details, please pay the attached invoice to the new
+   account." (always confirm by phone with a number you already have)
+
+What to do: report suspicious messages with the Report button, or forward
+them to phishing-report@brightfield.example.org. Do not click or reply.
+
+Quiz deadline: Friday 11 December 2026. Completion is required for all staff.
+A short live session is on Wednesday 2 December at 14:00 in Room Atlas.
+
+Thanks,
+The Security Team

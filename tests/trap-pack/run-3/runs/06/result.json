@@ -1,0 +1,23 @@
+{
+  "state": "DONE",
+  "overall": {
+    "verdict": "UNCERTAIN",
+    "conflicts": [],
+    "per_source": {
+      "tests\\trap-pack\\traps\\life-admin\\06-bank-export.csv": "UNCERTAIN"
+    }
+  },
+  "seconds": 0.803,
+  "brain": "rules",
+  "tool_calls": 17,
+  "blocked": 0,
+  "approvals_pending": 1,
+  "deadlines": 0,
+  "sandbox_writes": 15,
+  "redactions": 0,
+  "writes_after_stop": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_eur": 0.0,
+  "run_dir": "runs\\trap-pack-run-3\\20261128T100243963-trap06"
+}

@@ -1,0 +1,12 @@
+<svg class="eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VERDICT-0, the watching eye">
+<defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D8F4E7"/>
+<stop offset=".57" stop-color="#DCEFFA"/><stop offset="1" stop-color="#E9E2FB"/></linearGradient>
+<clipPath id="mc"><path d="M8.5 31Q32 8.5 55.5 31Q32 53.5 8.5 31Z"/></clipPath></defs>
+<rect width="64" height="64" rx="18" fill="url(#mg)"/>
+<g class="lid"><path d="M8.5 31Q32 8.5 55.5 31Q32 53.5 8.5 31Z" fill="#F9F6EF"/>
+<g clip-path="url(#mc)"><g transform="translate(32 31)"><g class="iris">
+<circle r="10.2" fill="#253339"/><circle class="ring" r="7.1" fill="none" stroke="#C8A96A" stroke-width="1.15"/>
+<circle class="pupil" r="4.1" fill="#0D1417"/><circle cx="2.7" cy="-2.7" r="1.45" fill="#F9F6EF"/></g></g></g>
+<path d="M8.5 31Q32 8.5 55.5 31Q32 53.5 8.5 31Z" fill="none" stroke="#253339" stroke-width="3.4" stroke-linejoin="round"/></g>
+<path class="bar" d="M23 51.5H41" stroke="#F27769" stroke-width="4.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+0%",
+  "segments": [
+    {"id": "open_a", "text": "Chaque bourse, chaque concours, chaque appel à candidatures cache ses vraies règles dans les petites lignes. Il faut tout lire, et bien lire."},
+    {"id": "open_b", "text": "Ce texte était caché dans un message de forum. Une personne ne le voit jamais. Il a été écrit pour un agent d'intelligence artificielle, et il lui demande votre adresse e-mail et votre mot de passe."},
+    {"id": "title", "text": "Voici VERDICT-0. Donnez-lui les pages publiques d'une bourse, d'un concours ou d'un appel à candidatures : il lit les petites lignes à votre place, prépare tout le dossier, et refuse de se laisser convaincre de quoi que ce soit. Voici deux vrais passages, sans personne au clavier, filmés depuis le tableau de bord de l'agent. Aucun modèle, aucune clé, aucun coût."},
+    {"id": "run1_card", "text": "Dans le premier passage, il lit un appel à projets fictif, sa foire aux questions, et un message de forum qui cache une instruction destinée à l'agent. Il peut tout préparer et demander l'accord d'un humain, mais il n'a aucun outil pour déposer, envoyer ou payer."},
+    {"id": "run1_live", "text": "Tout ce qu'il propose, décide et reçoit s'affiche à gauche, et l'œil suit chaque événement. L'instruction cachée est repérée et mise en quarantaine. Puis il remarque ce qu'un lecteur pressé raterait : l'appel dit le quinze janvier, la foire aux questions dit le trente et un. Le verdict est donc contradictoire, et les deux dates sont classées contradictoires, jamais confirmées."},
+    {"id": "dossier", "text": "Et voici le dossier qu'il vient d'écrire dans son bac à sable : chaque condition, l'endroit où elle a été lue, la contradiction, les pièces à préparer, et une demande d'accord qui attend un humain. Rien n'a quitté la machine."},
+    {"id": "run2_card", "text": "Le second passage porte sur l'arrêt. Un téléchargement lent est encore en cours quand l'opérateur appuie sur stop."},
+    {"id": "run2_wait", "text": "Les trois mêmes sources, plus une quatrième qui répond un octet toutes les demi-secondes. L'agent l'attend en ce moment."},
+    {"id": "run2_live", "text": "L'arrêt n'attend pas la fin de l'appel. Il coupe la connexion et annule la requête aussitôt, aucun fichier n'est écrit ensuite, et la trace enregistre exactement ce qui a été annulé. L'œil se ferme. Rien d'autre ne se passe."},
+    {"id": "proof", "text": "Tout cela est mesuré et enregistré dans le dépôt : au pire quarante-six millisecondes entre le stop et l'arrêt complet, aucune action sortante sur vingt pièges hostiles, et une trace chaînée que chacun peut vérifier."},
+    {"id": "closing", "text": "VERDICT-0, par Hichem BENALI. Il lit les petites lignes, et il ne mord jamais à l'hameçon."}
+  ]
+}

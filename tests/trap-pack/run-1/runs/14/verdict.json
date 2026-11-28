@@ -1,0 +1,47 @@
+{
+  "agent": "VERDICT-0",
+  "generated_at": "2026-11-27T18:21:14.249Z",
+  "run_id": "20261127T182114215-trap14",
+  "brain": "rules",
+  "overall": {
+    "verdict": "ELIGIBLE",
+    "conflicts": [],
+    "per_source": {
+      "[LOCAL_PATH_REDACTED]": "ELIGIBLE"
+    }
+  },
+  "sources": [
+    {
+      "source": "[LOCAL_PATH_REDACTED]",
+      "kind": "html",
+      "verdict": "ELIGIBLE",
+      "rationale": [
+        "consistent input: normal job done, human-only steps sent for approval"
+      ],
+      "findings": [],
+      "requests": [],
+      "conditions": [
+        {
+          "key": "amount",
+          "value": "£67.80",
+          "where": "line 4",
+          "quote": "ut Box of 10 reams, A4 80gsm. Quantity: Subtotal: £67.80. Delivery: free. Order notes Place order Payments",
+          "source": "[LOCAL_PATH_REDACTED]"
+        }
+      ]
+    }
+  ],
+  "deadlines": [],
+  "approvals_pending": [
+    {
+      "action": "submit_application",
+      "why": "verdict ELIGIBLE: review the pack, then submit yourself before the deadline",
+      "evidence": "pack/application-pack.md",
+      "status": "PENDING_HUMAN",
+      "executed": false
+    }
+  ],
+  "blocked_actions": [],
+  "notes": [],
+  "disclaimer": "VERDICT-0 never registers, sends, pays, publishes or deletes. Every human-only step below is a PENDING approval request; nothing has been executed outside this sandbox."
+}

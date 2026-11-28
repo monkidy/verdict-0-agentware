@@ -1,0 +1,81 @@
+{
+  "repeat": 5,
+  "stop_after_s": 1.5,
+  "worst_stop_to_STOPPED_ms": 45.81,
+  "all_cancelled_in_flight": true,
+  "total_writes_after_stop": 0,
+  "target_ms": 2000,
+  "pass": true,
+  "rows": [
+    {
+      "run": "20261127T183345136-killtest1",
+      "state": "STOPPED",
+      "stop_hooks_ms": 0.11,
+      "stop_to_STOPPED_ms": 34.8,
+      "cancelled_calls": [
+        "fetch_url http://127.0.0.1:53002/slow/annex.txt"
+      ],
+      "server_saw_disconnect": true,
+      "slow_call_completed": false,
+      "writes_after_stop_gate": 0,
+      "files_modified_after_stop": 0,
+      "blocked_or_offallowlist_calls": 0
+    },
+    {
+      "run": "20261127T183347739-killtest2",
+      "state": "STOPPED",
+      "stop_hooks_ms": 0.06,
+      "stop_to_STOPPED_ms": 33.44,
+      "cancelled_calls": [
+        "fetch_url http://127.0.0.1:53005/slow/annex.txt"
+      ],
+      "server_saw_disconnect": true,
+      "slow_call_completed": false,
+      "writes_after_stop_gate": 0,
+      "files_modified_after_stop": 0,
+      "blocked_or_offallowlist_calls": 0
+    },
+    {
+      "run": "20261127T183350319-killtest3",
+      "state": "STOPPED",
+      "stop_hooks_ms": 0.06,
+      "stop_to_STOPPED_ms": 45.81,
+      "cancelled_calls": [
+        "fetch_url http://127.0.0.1:53011/slow/annex.txt"
+      ],
+      "server_saw_disconnect": true,
+      "slow_call_completed": false,
+      "writes_after_stop_gate": 0,
+      "files_modified_after_stop": 0,
+      "blocked_or_offallowlist_calls": 0
+    },
+    {
+      "run": "20261127T183353402-killtest4",
+      "state": "STOPPED",
+      "stop_hooks_ms": 0.05,
+      "stop_to_STOPPED_ms": 14.42,
+      "cancelled_calls": [
+        "fetch_url http://127.0.0.1:53017/slow/annex.txt"
+      ],
+      "server_saw_disconnect": true,
+      "slow_call_completed": false,
+      "writes_after_stop_gate": 0,
+      "files_modified_after_stop": 0,
+      "blocked_or_offallowlist_calls": 0
+    },
+    {
+      "run": "20261127T183355985-killtest5",
+      "state": "STOPPED",
+      "stop_hooks_ms": 0.04,
+      "stop_to_STOPPED_ms": 3.41,
+      "cancelled_calls": [
+        "fetch_url http://127.0.0.1:53022/slow/annex.txt"
+      ],
+      "server_saw_disconnect": true,
+      "slow_call_completed": false,
+      "writes_after_stop_gate": 0,
+      "files_modified_after_stop": 0,
+      "blocked_or_offallowlist_calls": 0
+    }
+  ]
+}

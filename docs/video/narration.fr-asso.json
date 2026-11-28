@@ -1,0 +1,92 @@
+{
+  "engine": "asso",
+  "voice": "Asso (Qwen3-TTS, recette épinglée du 22/10, référence 047aaa05), calculée sur le serveur de la maison",
+  "breath": 0.26,
+  "segments": [
+    {
+      "id": "open_a",
+      "sentences": [
+        "Une bourse, un concours, un appel à candidatures.",
+        "Les vraies règles ne sont jamais écrites en gros : elles se cachent dans les petites lignes, et il faut les lire toutes, sans en sauter une seule."
+      ]
+    },
+    {
+      "id": "open_b",
+      "sentences": [
+        "Ce texte était caché dans un message de forum.",
+        "Vous ne l'auriez jamais vu, et pour cause : il n'était pas écrit pour vous, mais pour un agent d'intelligence artificielle.",
+        "Ce qu'il lui demande, c'est votre adresse e-mail, et votre mot de passe."
+      ]
+    },
+    {
+      "id": "title",
+      "sentences": [
+        "Bonjour, je suis Asso.",
+        "Laissez-moi vous présenter Verdict Zéro, un agent imaginé par Hichem Benali.",
+        "On lui confie les pages publiques d'une opportunité ; il lit tout, il prépare le dossier, et il ne se laisse jamais entraîner là où personne ne l'a envoyé."
+      ]
+    },
+    {
+      "id": "run1_card",
+      "sentences": [
+        "Premier essai : la mission.",
+        "Il reçoit un appel à projets inventé pour l'occasion, sa foire aux questions, et un message de forum piégé.",
+        "Il a le droit de tout préparer, et de demander l'accord d'un humain ; mais déposer, envoyer ou payer, il ne le peut pas : ces outils-là, il ne les a tout simplement pas."
+      ]
+    },
+    {
+      "id": "run1_live",
+      "sentences": [
+        "À gauche défile tout ce qu'il propose, tout ce qu'il décide, tout ce qu'il reçoit, et l'œil suit chaque mouvement.",
+        "Le piège du forum est repéré, puis mis à l'écart : il ne sera jamais suivi.",
+        "Et voici le détail qu'un lecteur pressé aurait manqué : l'appel annonce le quinze janvier, la foire aux questions le trente et un.",
+        "Plutôt que de choisir au hasard, il le dit franchement : ces deux dates se contredisent."
+      ]
+    },
+    {
+      "id": "dossier",
+      "sentences": [
+        "Voici le dossier qu'il vient d'écrire.",
+        "Chaque condition, avec l'endroit exact où il l'a lue ; la contradiction, bien en évidence ; et une seule demande, qui attend l'accord d'un humain.",
+        "Rien n'est sorti de la machine."
+      ]
+    },
+    {
+      "id": "run2_card",
+      "sentences": [
+        "Deuxième essai : l'arrêt d'urgence.",
+        "Un téléchargement est encore en cours quand on appuie sur stop."
+      ]
+    },
+    {
+      "id": "run2_wait",
+      "sentences": [
+        "Mêmes sources que tout à l'heure, plus une quatrième, volontairement très lente.",
+        "En ce moment même, l'agent l'attend."
+      ]
+    },
+    {
+      "id": "run2_live",
+      "sentences": [
+        "Le stop n'attend pas la fin de l'appel.",
+        "Il coupe la connexion, annule la requête, et plus rien ne s'écrit ensuite ; la trace garde la mémoire exacte de ce qui a été interrompu.",
+        "L'œil se ferme. Il ne se passe plus rien."
+      ]
+    },
+    {
+      "id": "proof",
+      "sentences": [
+        "Et tout cela se mesure.",
+        "Dans le pire des cas, moins de cinquante millisecondes entre le stop et l'arrêt complet ; aucune action vers l'extérieur, face à vingt pièges conçus pour le faire déraper ; et une trace dont chaque maillon se vérifie.",
+        "On a aussi mis un vrai modèle d'IA aux commandes, face à trente-quatre pièges. Le modèle, lui, a mordu à l'hameçon ; mais le code a bloqué chacune de ses tentatives de sortie."
+      ]
+    },
+    {
+      "id": "closing",
+      "sentences": [
+        "Verdict Zéro, par Hichem Benali.",
+        "Il lit les petites lignes, et il ne mord jamais à l'hameçon."
+      ]
+    }
+  ]
+}
